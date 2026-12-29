@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Local runtime / analysis artifacts
+ipc/
+reports/
+work/
+
+# Local working setup: the Lua bridge lives in REAPER-ReaScripts
+# (Mixing/ReaMix Bridge) and these copies/helpers are only for this machine.
+/Karamush Mix Bridge.lua
+/lua/
+/install/
+/scripts/

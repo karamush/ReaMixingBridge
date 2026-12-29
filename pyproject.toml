@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reamix"
+version = "0.1.0"
+description = "Python client, mixing helpers and objective audio analysis for REAPER (Karamush Mix Bridge)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Karamush" }]
+keywords = ["reaper", "reascript", "mixing", "mastering", "audio-analysis", "lufs"]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "soundfile>=0.12",
+    "pyloudnorm>=0.1.1",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/karamush/ReaMixingBridge"
+"Lua bridge (ReaScripts)" = "https://github.com/karamush/REAPER-ReaScripts"
+
+[project.scripts]
+reamix = "reamix.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
